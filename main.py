@@ -74,7 +74,3 @@ def main():
 
         else:
             print("Invalid option. Please try again and choose between the options.")
-
-
-if __name__ == "__main__":
-    main()
