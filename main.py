@@ -69,7 +69,7 @@ def main():
             break
 
         else:
-            print("Invalid option. Please choose add, get, get all, remove, count, or exit.")
+            print("Invalid option. Please try again and choose between the options.")
 
 
 if __name__ == "__main__":
