@@ -1,4 +1,8 @@
 # Member 3 Full Name
+
+from Magtoto import Playlist
+from Ramos import Song
+
 def input_song(label):
     while True:
         value = input(f"{label}: ").strip()
