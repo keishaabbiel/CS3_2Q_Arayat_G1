@@ -1,5 +1,5 @@
-from Magtoto import Playlist
-from Ramos import Song
+from Magtoto import Song
+from Ramos import Playlist
 
 def input_song(label):
     while True:
