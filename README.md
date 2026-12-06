@@ -1,5 +1,5 @@
 # Ceryna Eulyss P. Magtoto
-Contributor 1
+Created Song class
 # Keisha Abbiel B. Ramos | Contributor 2
 - Created the "playlist" class
 # Cloud S. Ramirez
