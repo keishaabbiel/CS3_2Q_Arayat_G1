@@ -1,5 +1,3 @@
-# Member 3 Full Name
-
 from Magtoto import Playlist
 from Ramos import Song
 
